@@ -1,9 +1,16 @@
-<?php require '../includes/header.php'; ?>
-<?php require '../config/db.php'; ?>
+<?php
+require '../includes/header.php';
+require '../config/db.php';
+require '../includes/functions.php';
+?>
 
 <h2>Login</h2>
 
 <?php
+if(isset($_GET['msg']) && $_GET['msg'] == 'logout') {
+    echo "<p style='color:green;font-weight:bold;'>You have been logged out successfully!</p>";
+}
+
 if($_POST) {
     $email = $_POST['email'];
     $pass = $_POST['password'];

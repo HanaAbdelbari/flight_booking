@@ -17,6 +17,6 @@
 <h1>Flight Booking Website</h1>
 <?php if(isset($_SESSION['user_id'])): ?>
     Welcome <b><?php echo $_SESSION['name']; ?></b>
-    | <a href='logout.php'>Logout</a>
+    | <a href="../logout.php">Logout</a>
     <hr>
 <?php endif; ?>
