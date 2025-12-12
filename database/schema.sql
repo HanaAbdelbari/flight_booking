@@ -21,7 +21,7 @@ CREATE TABLE companies (
     bio TEXT,
     address VARCHAR(255),
     location VARCHAR(100),
-    username VARCHAR(100) UNIQUE,
+    name VARCHAR(100) UNIQUE,
     logo_img VARCHAR(255),
     FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
     INDEX idx_user_id (user_id)
@@ -31,6 +31,7 @@ CREATE TABLE companies (
 CREATE TABLE passengers (
     id INT AUTO_INCREMENT PRIMARY KEY,
     user_id INT UNIQUE NOT NULL,
+    name VARCHAR(100),
     photo VARCHAR(255),
     passport_img VARCHAR(255),
     FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE,
@@ -87,7 +88,7 @@ CREATE TABLE messages (
     id INT AUTO_INCREMENT PRIMARY KEY,
     sender_id INT NOT NULL,
     receiver_id INT NOT NULL,
-    flight_id INT NULL,                      -
+    flight_id INT NULL,
     message TEXT NOT NULL,
     is_read TINYINT DEFAULT 0,
     sent_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
