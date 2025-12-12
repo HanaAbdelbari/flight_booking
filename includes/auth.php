@@ -1,1 +1,0 @@
-//Session check + user type verification
