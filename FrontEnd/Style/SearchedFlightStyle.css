@@ -1,0 +1,263 @@
+/* General Reset */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    background-color: #f9fafb; /* changed from #fcfcfc */
+    color: #1f2937; /* text-dark */
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 5%;
+    background: #ffffff;
+    align-items: center;
+    border-bottom: 1px solid #eee; /* light border like style1 */
+}
+
+.logo {
+    color: #3f5d2a; /* primary green */
+    font-weight: bold;
+    font-size: 24px;
+}
+
+.nav-links a {
+    margin-left: 20px;
+    text-decoration: none;
+    color: #6b7280; /* text-muted */
+    font-size: 15px;
+}
+
+.profile-pic {
+    border-radius: 50%;
+    margin-left: 15px;
+    vertical-align: middle;
+}
+
+/* Search Header */
+.search-section {
+    padding: 25px 5%;
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.02);
+}
+
+.search-bar {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.search-bar input {
+    padding: 12px;
+    border: 1px solid #eee; /* border similar to style1 */
+    border-radius: 4px;
+    flex: 1;
+}
+
+.btn-search {
+    background: #3f5d2a; /* primary */
+    color: white;
+    padding: 0 35px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.filters button {
+    background: white;
+    border: 1px solid #eee; /* light border */
+    padding: 8px 16px;
+    border-radius: 4px;
+    margin-right: 8px;
+    color: #6b7280; /* text-muted */
+    cursor: pointer;
+}
+
+.map-placeholder{
+    margin-top: 20px;
+    align-items: center;
+}
+/* Main Content Layout */
+.content-wrapper {
+    display: flex;
+    padding: 40px 5%;
+    gap: 40px;
+}
+
+.results-container { flex: 2; }
+.sidebar { flex: 1; }
+
+/* Cards & Hover Effects */
+.card {
+    background: #ffffff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    transition: box-shadow 0.3s ease;
+}
+
+.flight-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px;
+    margin-bottom: 5px;
+}
+
+.airline-info { display: flex; gap: 15px; align-items: center; }
+.time { font-size: 18px; font-weight: 500; margin: 0; color: #1f2937; }
+.name { color: #6b7280; font-size: 14px; margin: 0; }
+
+.price { text-align: right; }
+.price p { font-size: 18px; font-weight: bold; margin: 0; color: #3f5d2a; }
+.price span { color: #6b7280; font-size: 12px; }
+/* Styling for the new airline logos */
+.airline-logo {
+    width: 40px;      /* Matches the size in your image */
+    height: 40px;
+    object-fit: contain; /* Prevents stretching */
+    border-radius: 4px;
+}
+
+.airline-info {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+    min-width: 200px;
+}
+
+.duration {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0;
+    color: #27273F;
+}
+
+.flight-times {
+    color: #27273F;
+    font-weight: 500;
+}
+
+.stops span {
+    color: #7C8DB0;
+    font-size: 12px;
+}
+/* Sidebar UI */
+.price-grid, .price-rating {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    margin-bottom: 25px;
+}
+
+.badge {
+    background: #3f5d2a; /* primary */
+    color: white;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 11px;
+    float: right;
+}
+
+.btn-show-all {
+    width: 100%;
+    padding: 14px;
+    background: transparent;
+    border: 1px solid #2f4720;
+    background-color: #2f4720;
+    color: #ffffff;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* Extra Content Section */
+.extra-content { padding: 0 5% 60px; }
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 40px 0 20px;
+}
+
+.view-all { text-decoration: none; color: #6b7280; font-size: 14px; }
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* Stay card images */
+.card.stay-card img {
+    width: 100%;
+    height: 240px; /* consistent with your grid style */
+    object-fit: cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.card.dest-card img{
+    width: 100%;
+    height: 240px; /* consistent with your grid style */
+    object-fit: cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.card-body { padding: 15px; }
+.card-body h4 { margin: 0 0 10px 0; font-size: 16px; color: #1f2937; }
+.card-body p { color: #6b7280; font-size: 13px; line-height: 1.5; margin: 0; }
+
+.card-title-row { display: flex; justify-content: space-between; align-items: center; }
+.card-price { font-weight: bold; color: #3f5d2a; }
+
+/* ================= FOOTER REVISED ================= */
+.site-footer {
+    background: white;
+    color: #6b7280;
+    padding: 64px 6% 32px;
+    border-top: 1px solid #eee;
+    text-align: left;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 48px;
+}
+
+.footer-links {
+    display: flex;
+    gap: 64px;
+}
+
+.footer-column h4 {
+    color: #1f2937;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.footer-column a {
+    display: block;
+    color: #6b7280;
+    text-decoration: none;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 32px;
+    border-top: 1px solid #eee;
+}
+
+.social-icons {
+    display: flex;
+    gap: 16px;
+    font-size: 18px;
+}

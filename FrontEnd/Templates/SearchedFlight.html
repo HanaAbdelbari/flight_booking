@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link rel="stylesheet" href="../Style/SearchedFlightStyle.css">
+</head>
+<body>
+<nav class="navbar">
+    <div class="logo">Tripma</div>
+    <div class="nav-links">
+        <a href="#">Flights</a>
+        <a href="#">Hotels</a>
+        <a href="#">Packages</a>
+        <a href="#">My trips</a>
+        <img src="https://via.placeholder.com/32" alt="Profile" class="profile-pic">
+    </div>
+</nav>
+
+<header class="search-section">
+    <div class="search-bar">
+        <input type="text" placeholder="SFO" value="SFO">
+        <input type="text" placeholder="NRT" value="NRT">
+        <input type="text" placeholder="Depart - Return">
+        <input type="text" placeholder="1 adult">
+        <button class="btn-search">Search</button>
+    </div>
+    <div class="filters">
+        <button>Max price</button>
+        <button>Shops</button>
+        <button>Times</button>
+        <button>Airlines</button>
+        <button>Seat class</button>
+        <button>More</button>
+    </div>
+</header>
+
+<main class="content-wrapper">
+    <section class="results-container">
+        <h3>Choose a <strong>departing</strong> flight</h3>
+
+        <div class="card flight-card">
+            <div class="airline-info">
+                <img src="../imgs/Hawaiian%20Airlines.png" alt="Hawaiian Airlines" class="airline-logo">
+                <div>
+                    <p class="duration">16h 45m</p>
+                    <p class="name">Hawaiian Airlines</p>
+                </div>
+            </div>
+            <div class="flight-times">7:00AM - 4:15PM</div>
+            <div class="stops">1 stop <br><span>2h 45m in HNL</span></div>
+            <div class="price">
+                <p>$624</p>
+                <span>round trip</span>
+            </div>
+        </div>
+
+        <div class="card flight-card">
+            <div class="airline-info">
+                <img src="../imgs/flight%20list/Qantas%20Airlines.png" alt="Japan Airlines" class="airline-logo">
+                <div>
+                    <p class="duration">18h 22m</p>
+                    <p class="name">Japan Airlines</p>
+                </div>
+            </div>
+            <div class="flight-times">7:35AM - 12:15PM</div>
+            <div class="stops">1 stop <br><span>50m in HKG</span></div>
+            <div class="price">
+                <p>$663</p>
+                <span>round trip</span>
+            </div>
+        </div>
+
+        <div class="card flight-card">
+            <div class="airline-info">
+                <img src="../imgs/flight%20list/United%20Airlines.png" alt="Delta" class="airline-logo">
+                <div>
+                    <p class="duration">18h 52m</p>
+                    <p class="name">Delta</p>
+                </div>
+            </div>
+            <div class="flight-times">9:47AM - 4:15PM</div>
+            <div class="stops">1 stop <br><span>4h 05m in ICN</span></div>
+            <div class="price">
+                <p>$756</p>
+                <span>round trip</span>
+            </div>
+        </div>
+
+        <button class="btn-show-all">Show all flights</button>
+    </section>
+
+    <aside class="sidebar">
+        <div class="price-grid">
+            <h4>Price grid (flexible dates)</h4>
+            <div class="grid-table">
+                <img src="../imgs/Price%20Grid.png" alt="Price Grid">
+                <img src="../imgs/Price%20History.png" alt="Price History">
+            </div>
+        </div>
+        <div class="price-rating">
+            <h4>Price rating <span class="badge">Buy soon</span></h4>
+            <p>We recommend booking soon. The average cost is $750, but could rise 18% in two weeks.</p>
+        </div>
+    </aside>
+
+</main>
+<section class="extra-content">
+    <div class="section-header">
+        <h3>Find <strong>places to stay</strong> in Japan</h3>
+        <a href="#" class="view-all">All →</a>
+    </div>
+    <div class="card-grid">
+        <div class="card stay-card">
+            <img src="../imgs/yang-deng-ELlfT9NV6jc-unsplash%20(1)%2017.png" alt="Hotel">
+            <div class="card-body">
+                <h4>Hotel Kaneyamaen and Bessho SASA</h4>
+                <p>Located at the base of Mount Fuji, Hotel Kaneyamaen is a traditional Japanese ryokan...</p>
+            </div>
+        </div>
+        <div class="card stay-card">
+            <img src="../imgs/yang-deng-ELlfT9NV6jc-unsplash%20(1)%209.png" alt="Hotel">
+            <div class="card-body">
+                <h4>HOTEL THE FLAG 大阪市</h4>
+                <p>Make a stop in Osaka and stay at HOTEL THE FLAG, just a few minutes walk to experience...</p>
+            </div>
+        </div>
+        <div class="card stay-card">
+            <img src="../imgs/yang-deng-ELlfT9NV6jc-unsplash%20(1)%2014.png" alt="Hotel">
+            <div class="card-body">
+                <h4>9 Hours Shinjuku</h4>
+                <p>Experience a truly unique stay in an authentic Japanese capsule hotel in Shinjuku...</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-header">
+        <h3>People in <strong>San Francisco</strong> also searched for</h3>
+        <a href="#" class="view-all">All →</a>
+    </div>
+    <div class="card-grid">
+        <div class="card dest-card">
+            <img src="../imgs/yang-deng-ELlfT9NV6jc-unsplash%20(1)%2020.png" alt="Shanghai">
+            <div class="card-body">
+                <div class="card-title-row">
+                    <h4>Shanghai, <span>China</span></h4>
+                    <span class="card-price">$598</span>
+                </div>
+                <p>An international city rich in culture.</p>
+            </div>
+        </div>
+        <div class="card dest-card">
+            <img src="../imgs/yang-deng-ELlfT9NV6jc-unsplash%20(1)%2019.png" alt="Nairobi">
+            <div class="card-body">
+                <div class="card-title-row">
+                    <h4>Nairobi, <span>Kenya</span></h4>
+                    <span class="card-price">$1,248</span>
+                </div>
+                <p>Dubbed the Safari Capital of the World.</p>
+            </div>
+        </div>
+        <div class="card dest-card">
+            <img src="../imgs/yiranding-aIG78YGhDmM-unsplash%207.png" alt="Seoul">
+            <div class="card-body">
+                <div class="card-title-row">
+                    <h4>Seoul, <span>South Korea</span></h4>
+                    <span class="card-price">$589</span>
+                </div>
+                <p>This modern city is a traveler’s dream.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="site-footer">
+    <div class="footer-container">
+        <div class="footer-brand">
+            <div class="logo">Tripma</div>
+        </div>
+        <div class="footer-links">
+            <div class="footer-column">
+                <h4>About</h4>
+                <a href="#">About Tripma</a>
+                <a href="#">How it works</a>
+                <a href="#">Careers</a>
+                <a href="#">Press</a>
+            </div>
+            <div class="footer-column">
+                <h4>Partner with us</h4>
+                <a href="#">Partnership programs</a>
+                <a href="#">Affiliate program</a>
+                <a href="#">Connectivity partners</a>
+            </div>
+            <div class="footer-column">
+                <h4>Support</h4>
+                <a href="#">Help Center</a>
+                <a href="#">Contact us</a>
+                <a href="#">Privacy policy</a>
+            </div>
+            <div class="footer-column">
+                <h4>Get the app</h4>
+                <a href="#">Tripma for Android</a>
+                <a href="#">Tripma for iOS</a>
+                <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Download_on_the_App_Store_Badge.svg" width="120" alt="App Store"></a>
+                <a href="#"><img src="https://upload.wikimedia.org/wikipedia/commons/7/78/Google_Play_Store_badge_EN.svg" width="120" alt="Play Store"></a>
+            </div>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <div class="social-icons">
+            <i class="fab fa-twitter"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-facebook"></i>
+        </div>
+        <p>© 2025 Triptopia Incorporated</p>
+    </div>
+</footer>
+<script src="../Scripts/LandingPageScript.js"></script>
+</body>
+</html>
