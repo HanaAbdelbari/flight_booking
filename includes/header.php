@@ -2,6 +2,13 @@
 if (!isset($_SESSION)) {
     session_start();
 }
+// Compute web-accessible base URL for the project dynamically.
+$docRoot = str_replace('\\','/', rtrim($_SERVER['DOCUMENT_ROOT'], "\\/"));
+$projectDir = str_replace('\\','/', dirname(__DIR__));
+$baseUrl = str_replace($docRoot, '', $projectDir);
+if ($baseUrl === '') {
+    $baseUrl = '/';
+}
 ?>
 <!DOCTYPE html>
 <html lang="en">
@@ -11,17 +18,17 @@ if (!isset($_SESSION)) {
     <title><?php echo isset($pageTitle) ? $pageTitle . ' | ' : ''; ?>Flight Booking System</title>
     
     <!-- Main CSS -->
-    <link rel="stylesheet" href="/flight_booking/assets/css/main.css">
-    <link rel="stylesheet" href="/flight_booking/assets/css/auth.css">
+    <link rel="stylesheet" href="<?php echo $baseUrl; ?>/assets/css/main.css">
+    <link rel="stylesheet" href="<?php echo $baseUrl; ?>/assets/css/auth.css">
     
     <!-- Role-specific CSS -->
     <?php if (isset($_SESSION['type'])): ?>
         <?php if ($_SESSION['type'] === 'company'): ?>
-            <link rel="stylesheet" href="/flight_booking/assets/css/company.css">
+            <link rel="stylesheet" href="<?php echo $baseUrl; ?>/assets/css/company.css">
         <?php else: ?>
-            <link rel="stylesheet" href="/flight_booking/assets/css/passenger.css">
+            <link rel="stylesheet" href="<?php echo $baseUrl; ?>/assets/css/passenger.css">
         <?php endif; ?>
-        <link rel="stylesheet" href="/flight_booking/assets/css/flight.css">
+        <link rel="stylesheet" href="<?php echo $baseUrl; ?>/assets/css/flight.css">
     <?php endif; ?>
     
     <!-- Additional CSS if needed -->
