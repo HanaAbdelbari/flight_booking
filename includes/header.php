@@ -1,22 +1,44 @@
-<?php session_start(); ?>
+<?php
+if (!isset($_SESSION)) {
+    session_start();
+}
+// Compute web-accessible base URL for the project dynamically.
+$docRoot = str_replace('\\','/', rtrim($_SERVER['DOCUMENT_ROOT'], "\\/"));
+$projectDir = str_replace('\\','/', dirname(__DIR__));
+$baseUrl = str_replace($docRoot, '', $projectDir);
+if ($baseUrl === '') {
+    $baseUrl = '/';
+}
+?>
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Flight Booking System</title>
-    <style>
-        body { font-family: Arial; margin: 40px; }
-        table { border-collapse: collapse; width: 100%; }
-        th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
-        th { background: #f0f0f0; }
-        a { color: blue; text-decoration: none; }
-        .btn { padding: 8px 15px; background: #007bff; color: white; border: none; cursor: pointer; }
-        .btn-danger { background: red; }
-    </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title><?php echo isset($pageTitle) ? $pageTitle . ' | ' : ''; ?>Flight Booking System</title>
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="<?php echo $baseUrl; ?>/assets/css/main.css">
+    <link rel="stylesheet" href="<?php echo $baseUrl; ?>/assets/css/auth.css">
+    
+    <!-- Role-specific CSS -->
+    <?php if (isset($_SESSION['type'])): ?>
+        <?php if ($_SESSION['type'] === 'company'): ?>
+            <link rel="stylesheet" href="<?php echo $baseUrl; ?>/assets/css/company.css">
+        <?php else: ?>
+            <link rel="stylesheet" href="<?php echo $baseUrl; ?>/assets/css/passenger.css">
+        <?php endif; ?>
+        <link rel="stylesheet" href="<?php echo $baseUrl; ?>/assets/css/flight.css">
+    <?php endif; ?>
+    
+    <!-- Additional CSS if needed -->
+    <?php if (isset($additionalCSS)): ?>
+        <?php foreach ($additionalCSS as $css): ?>
+            <link rel="stylesheet" href="<?php echo $css; ?>">
+        <?php endforeach; ?>
+    <?php endif; ?>
 </head>
 <body>
-<h1>Flight Booking Website</h1>
-<?php if(isset($_SESSION['user_id'])): ?>
-    Welcome <b><?php echo $_SESSION['name']; ?></b>
-    | <a href="../logout.php">Logout</a>
-    <hr>
-<?php endif; ?>
+    <?php require_once __DIR__ . '/navbar.php'; ?>
+    
+    <main class="main-content">
